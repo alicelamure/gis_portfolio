@@ -2,7 +2,7 @@
 
 For this short part of a project on Pyrenean forest, I wanted to discuss the evolution of tree cover in and out of a protected area (restricted area of a Parc National, and periphery of said Parc National). In order to achieve this project I used orthoimagery and photo-interpretation over two 1x1km squares. The squares, as shown below, were selected according to their localisation. The hatched area is the restricted area of the Parc National. 
 
-[![Selected areas](images/selected_areas.png)](images/selected_areas)
+[![Selected areas](images/selected_areas)](images/selected_areas)
 
 Orthoimageries of tree cover were analysed by photo-interpretation. I compared imagery produced between 1950 and 1965 (around the time when the Parc was created) to new imagery, produced in 2020. In order to distinguish different vegetation types (herbaceous, shrubs, deciduous, coniferous, mixed), I carried out a quick literature review. This notably gave me tools to classify trees according to their tint and their texture (Ghaith, A., 2018; Othmani, A., 2014). As shown below, deciduous trees are often very close to each other and show a homogenous texture, whereas conifers are darker and their disposition and texture is more heterogenous.
 
