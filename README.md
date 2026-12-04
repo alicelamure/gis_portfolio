@@ -36,3 +36,9 @@ Even though I described each project in English, the layout of many maps is stil
 <a href="forest_evolution_protected_area/"><h3> 5. Tree cover evolution in and out of a protected area : long term analysis of orthoimagery </h3></a>
 <a href="forest_evolution_protected_area/"><img src="forest_evolution_protected_area/images/vectorized_areas" alt="Photo-interpretation of tree cover" style="width:100%; height:200px; object-fit:cover;"></a>
 </div>
+
+<div>
+<a href="air_pollution_clustering/"><h3> 6. Air pollution in Auvergne-Rhône-Alpes : using clustering to distinguish different environmental profiles </h3></a>
+<a href="air_pollution_clustering/"><img src="air_pollution_clustering/images/pollution_air_distrib.png" alt="Clustering of environmental profiles" style="width:100%; height:200px; object-fit:cover;"></a>
+</div>
+
